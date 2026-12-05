@@ -20,52 +20,34 @@ Coretide is a technology, infrastructure and cybersecurity company for organisat
 
 ---
 
-## 🏗️ How it's built
-
-| Layer | Approach |
-|---|---|
-| **Workspace backend** (what clients log into) | Engineered from scratch by Martins Omeke, with no third-party plugins. Every layer is owned and understood in-house. |
-| **Marketing site** (coretide.io) | WordPress + Elementor: fast to update, so engineering time stays on the product |
-
----
-
 ## 🛡️ Coretide Console
 
-The Console is CoreTide's security control centre. It's built around one idea: **every action on sensitive data must be justified, limited by policy, and recorded.**
+[app.coretide.io](https://app.coretide.io) is the client workspace, built in-house under the direction of Martins Omeke. Clients sign in, order services, pay securely and follow each engagement from scheduled to delivered.
 
-### Core modules
+### Security by design
 
-| Module | Purpose |
+| Control | How it works |
 |---|---|
-| **Investigations** | Review suspicious or blocked activity in one place |
-| **Agents** | Manage the people and automated agents that act on business systems |
-| **Policies** | Define exactly what each agent may do, and under what scope |
-| **Audit log** | A permanent record of every request, decision and outcome |
+| **Passwordless sign-in** | One-time links that work once and expire in 15 minutes. No passwords to steal or reuse. |
+| **Client isolation** | Every workspace is sealed. Requests for another client's data are denied by default and reveal nothing. |
+| **Secure payments** | Checkout through Paystack, verified server-side before any order is confirmed. |
+| **Protected sessions** | Encrypted, secure-only sessions. |
+| **Controlled releases** | Every change is tested and staged first. Production releases require manual approval. |
 
-### Example: stopping data exfiltration by policy
+### Design principles
+- **Least privilege:** access is tied to the client and the task in front of them
+- **Deny by default:** anything outside scope is refused, not just flagged
+- **Verify, don't trust:** payments and identities are confirmed server-side
+- **Full traceability:** every release is recorded and reversible
 
-A support agent requests a full customer data export. The request falls outside the scope of the ticket the agent is working on.
-
-```
-Request:   Customer data export
-Agent:     Support agent
-Policy:    Support access v3
-Decision:  ❌ BLOCKED (outside ticket scope)
-Exported:  0 records
-Logged:    ✅ Audit log + Investigations
-```
-
-**Design principles behind this:**
-- **Least privilege:** agents only get access tied to the task in front of them
-- **Policy as the gatekeeper:** decisions come from versioned policies, not ad-hoc judgement
-- **Deny by default:** anything outside scope is blocked, not just flagged
-- **Full traceability:** every decision is auditable after the fact
+### Roadmap
+A security control centre for client teams: investigations, agent permissions, versioned policies and a permanent audit log.
 
 ---
 
 ## 🎓 CISE: Coretide Institute of Security Engineering
 
-CISE is CoreTide's learning platform: structured courses and hands-on labs in cybersecurity.
+*In development.* Structured courses and hands-on labs in cybersecurity.
 
 **Sample lab: impossible travel detection**
 An account signs in from **London** and then from **Bucharest** six minutes later. No one can travel that distance in that time, so the account is flagged for review. Learners work through the investigation the way a real security analyst would.
@@ -74,7 +56,7 @@ An account signs in from **London** and then from **Bucharest** six minutes late
 
 ## ✅ Quality process
 
-Every system CoreTide ships goes through **two human reviews** before release:
+Every system Coretide ships goes through **two human reviews** before release:
 
 1. **System Review:** structure, performance and reliability
 2. **Final Review:** consistency and the experience across every screen
@@ -83,10 +65,10 @@ Every system CoreTide ships goes through **two human reviews** before release:
 
 ## 📈 Results
 
-- **Custom workstations:** CoreTide-built PCs stabilised an organisation's systems and **cut client complaints by 30%**
+- **Custom workstations:** Coretide-built PCs stabilised an organisation's systems and **cut client complaints by 30%**
 - **Business systems:** consolidated a client's scattered enquiries into a single system
 
-*(Client names withheld. CoreTide honours every NDA it signs.)*
+*(Client names withheld. Coretide honours every NDA it signs.)*
 
 ---
 

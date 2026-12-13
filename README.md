@@ -30,7 +30,7 @@ Coretide is a technology, infrastructure and cybersecurity company for organisat
 |---|---|
 | **Passwordless sign-in** | One-time links that work once and expire in 15 minutes. No passwords to steal or reuse. |
 | **Client isolation** | Every workspace is sealed. Requests for another client's data are denied by default and reveal nothing. |
-| **Secure payments** | Checkout through Paystack, verified server-side before any order is confirmed. |
+| **Secure payments** | **Secure payments** | Every payment is verified server-side before any order is confirmed. ||
 | **Protected sessions** | Encrypted, secure-only sessions. |
 | **Controlled releases** | Every change is tested and staged first. Production releases require manual approval. |
 
